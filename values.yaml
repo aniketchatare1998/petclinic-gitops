@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: 105534390838.dkr.ecr.ap-south-1.amazonaws.com/petclinic
   pullPolicy: Always
-  tag: "4"
+  tag: "6"
 
 service:
   type: NodePort
